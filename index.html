@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no"
+    />
+    <title>DON'T FALL - by Álvaro González</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div id="game-container">
+      <canvas id="gameCanvas" width="480" height="640"></canvas>
+
+      <button id="btn-pause-touch" aria-label="Pausar">II</button>
+
+      <div id="touch-controls">
+        <div class="touch-group-left">
+          <button id="btn-left" class="touch-btn" aria-label="Izquierda">
+            ◀
+          </button>
+          <button id="btn-right" class="touch-btn" aria-label="Derecha">
+            ▶
+          </button>
+        </div>
+        <div class="touch-group-right">
+          <button id="btn-jump" class="touch-btn jump-btn" aria-label="Saltar">
+            ▲
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <script type="module" src="js/main.js"></script>
+  </body>
+</html>
